@@ -1,0 +1,130 @@
+{
+  "version": 2,
+  "serp": {
+    "vacancyCard": [
+      "[data-qa=\"vacancy-serp__vacancy\"]",
+      "[data-qa=\"vacancy-serp__vacancy_standard\"]",
+      "[data-qa=\"vacancy-serp__vacancy_standard_plus\"]",
+      "[data-qa=\"vacancy-serp__vacancy_premium\"]",
+      "[data-qa^=\"vacancy-serp__vacancy \"]",
+      ".vacancy-card--z_UXteNo7bRGzxWVcL7y"
+    ],
+    "titleLink": [
+      "[data-qa=\"serp-item__title\"]",
+      "a[data-qa=\"bloko-link\"][href*=\"/vacancy/\"]",
+      "a[href*=\"/vacancy/\"]"
+    ],
+    "companyName": [
+      "[data-qa=\"vacancy-serp__vacancy-employer\"]",
+      "[data-qa=\"vacancy-serp__vacancy-employer-text\"]"
+    ],
+    "snippet": [
+      "[data-qa=\"vacancy-serp__vacancy_snippet_requirement\"]",
+      "[data-qa=\"vacancy-serp__vacancy_snippet_responsibility\"]",
+      ".g-user-content"
+    ],
+    "skillTag": [
+      "[data-qa=\"bloko-tag__text\"]",
+      "[data-qa=\"skills-element\"]",
+      "[data-qa=\"vacancy-serp__vacancy-key-skill\"]"
+    ],
+    "respondButton": [
+      "[data-qa=\"vacancy-serp__vacancy_response\"]",
+      "[data-qa*=\"vacancy_response\"]",
+      "a[href*=\"/applicant/vacancy_response\"]"
+    ],
+    "nextPageButton": [
+      "[data-qa=\"pager-next\"]",
+      "a[data-qa=\"pager-next\"]",
+      "a[rel=\"next\"]"
+    ]
+  },
+  "modal": {
+    "container": [
+      "[data-qa=\"vacancy-response-popup-form\"]",
+      "[data-qa=\"vacancy-response-popup\"]",
+      "[data-qa=\"modal-overlay\"]",
+      ".bloko-modal"
+    ],
+    "letterToggle": [
+      "[data-qa=\"vacancy-response-letter-toggle\"]",
+      "[data-qa=\"vacancy-response-letter-informer\"]",
+      "[data-qa=\"vacancy-response-popup-form-add-letter\"]",
+      "button[data-qa*=\"letter-toggle\"]"
+    ],
+    "letterTextarea": [
+      "textarea[data-qa=\"vacancy-response-popup-form-letter-input\"]",
+      "[data-qa=\"vacancy-response-letter-input\"]",
+      "textarea[name=\"letter\"]",
+      "textarea[data-qa*=\"letter\"]",
+      "textarea[name=\"text\"]"
+    ],
+    "letterSubmit": [
+      "[data-qa=\"vacancy-response-letter-submit\"]",
+      "[data-qa=\"vacancy-response-popup-form-letter-submit\"]",
+      "[data-qa=\"vacancy-response-submit-popup\"]"
+    ],
+    "submitButton": [
+      "[data-qa=\"vacancy-response-submit-popup\"]",
+      "button[type=\"submit\"][data-qa*=\"response\"]",
+      "button[type=\"submit\"]"
+    ],
+    "closeButton": [
+      "[data-qa=\"vacancy-response-popup-close-button\"]",
+      "[data-qa=\"modal-close\"]",
+      "[data-qa=\"bloko-modal-close\"]",
+      "button[aria-label=\"Закрыть\"]"
+    ],
+    "resumeRadioItem": [
+      "[data-qa=\"resume-title\"]",
+      "input[name=\"resume\"]"
+    ],
+    "testIndicator": [
+      "[data-qa=\"task-body\"]",
+      "[data-qa=\"vacancy-response-popup-test\"]",
+      "[data-qa=\"vacancy-response-task\"]",
+      "[data-qa=\"vacancy-response-questions\"]",
+      "textarea[name^=\"task_\"]",
+      "input[name^=\"task_\"]"
+    ]
+  },
+  "resumePage": {
+    "card": [
+      "[data-qa=\"resume\"]",
+      "[data-qa=\"resume-card\"]"
+    ],
+    "title": [
+      "[data-qa=\"resume-block-title-position\"]",
+      "[data-qa=\"resume-position-title\"]",
+      "[data-qa=\"resume-title\"]",
+      "h1[data-qa=\"bloko-header-1\"]"
+    ],
+    "skillTag": [
+      "[data-qa=\"skills-card\"] [data-qa^=\"skill-tag-\"]",
+      "[data-qa^=\"skill-tag-\"]",
+      "[data-qa=\"skills-table\"] [data-qa=\"bloko-tag__text\"]",
+      "[data-qa=\"resume-block-skills\"] [data-qa=\"bloko-tag__text\"]",
+      "[data-qa=\"bloko-tag__text\"]"
+    ],
+    "experienceBlock": [
+      "[data-qa=\"profile-experience-company-card\"]",
+      "[data-qa=\"resume-list-card-experience\"]",
+      "[data-qa=\"resume-block-experience\"]",
+      "[data-qa=\"resume-block-experience-description\"]"
+    ],
+    "touchButton": [
+      "[data-qa=\"resume-update-button\"]",
+      "[data-qa=\"resume-update-button_actions\"]"
+    ]
+  },
+  "guard": {
+    "captcha": [
+      "[data-qa=\"captcha\"]",
+      "iframe[src*=\"captcha\"]",
+      "img[src*=\"captcha\"]"
+    ],
+    "dailyLimitReached": [
+      "[data-qa=\"vacancy-response-popup-limit-exceeded\"]"
+    ]
+  }
+}
