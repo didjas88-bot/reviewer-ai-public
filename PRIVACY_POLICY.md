@@ -1,35 +1,35 @@
 # Политика конфиденциальности / Privacy Policy — ревьювер.ai
 
-**Дата обновления / Last updated:** 2026-11-29
+**Дата обновления / Last updated:** 2 декабря 2026 г.
 
 ---
 
 ## Русская версия
 
-Расширение **ревьювер.ai** — независимый инструмент-ассистент для анализа вакансий, оценки совпадения резюме и подготовки сопроводительных писем на площадках `hh.ru`, `hh.kz` и `rabota.by`. Расширение не аффилировано с сервисом HeadHunter (`hh.ru`).
+Расширение **ревьювер.ai** — независимый инструмент-помощник для анализа вакансий, оценки совпадения резюме и подготовки сопроводительных писем на площадках `hh.ru`, `hh.kz` и `rabota.by`. Расширение не связано с сервисом HeadHunter (`hh.ru`) и не является его официальным продуктом.
 
 ### 1. Какие данные обрабатываются
-Расширение работает исключительно в браузере пользователя и может считывать со страниц HH.ru:
-- данные резюме пользователя (должность, навыки, текст опыта);
+Расширение работает исключительно в браузере пользователя (Google Chrome, Яндекс Браузер и другие браузеры на движке Chromium) и считывает со страниц HH.ru:
+- данные резюме пользователя (должность, навыки, описание опыта);
 - данные карточек и страниц вакансий (название, компания, описание, требуемые навыки);
 - статусы откликов в разделе переговоров (воронка откликов);
-- пользовательские настройки фильтров, шаблоны писем и журнал событий.
+- пользовательские настройки фильтров, шаблоны писем и локальный журнал событий.
 
-### 2. Где хранятся данные
-Все настройки, кэш резюме, история откликов, аналитика ATS и API-ключи AI-провайдеров хранятся **исключительно локально** в `chrome.storage.local` на устройстве пользователя. У разработчика нет собственного сервера для сбора, хранения или передачи персональных данных, резюме или ключей пользователей.
+### 2. Локальное хранение и требования 152-ФЗ
+Все настройки, кэш резюме, история откликов, статистика требований работодателей и ключи доступа к нейросетям хранятся **исключительно локально** в хранилище браузера (`chrome.storage.local`) на устройстве пользователя. Разработчик бесплатной версии не осуществляет сбор, передачу, накопление или хранение персональных данных пользователей на собственных серверах и не передаёт их третьим лицам.
 
-### 3. Передача данных третьим лицам (модель BYOK)
-- По умолчанию расширение может работать в автономном шаблонном режиме без подключения внешних нейросетей.
-- Если пользователь самостоятельно подключает внешний AI-провайдер (OpenAI, DeepSeek, Google Gemini, OpenRouter, Anthropic, Ollama или пользовательский endpoint) со своим API-ключом (BYOK), фрагменты текста резюме и описания вакансии отправляются **напрямую из браузера пользователя** на выбранный им endpoint после явного предоставления браузерного разрешения (`optional_host_permissions`).
-- Обработка таких запросов регулируется политикой конфиденциальности выбранного пользователем AI-провайдера. Разработчик расширения не имеет доступа к вашим API-ключам и переписке.
+### 3. Подключение нейросети со своим ключом
+- По умолчанию расширение работает в автономном шаблонном режиме без подключения сторонних нейросетей.
+- Если пользователь самостоятельно подключает облачную или локальную нейросеть (DeepSeek, Google Gemini, OpenAI, OpenRouter, Qwen, Ollama и др.) со своим API-ключом, фрагменты резюме и вакансии отправляются **напрямую из браузера пользователя** на выбранный адрес только после явного подтверждения разрешения браузера (`optional_host_permissions`).
+- Обработка запросов на стороне выбранного сервиса нейросети регулируется его политикой конфиденциальности. Разработчик не имеет доступа к вашим ключам и текстам писем.
 
 ### 4. Статическая конфигурация селекторов
-Для совместимости с обновлениями вёрстки HH.ru расширение периодически загружает статический JSON-файл `config/hh-selectors.json` (только чтение). Персональные данные или идентификаторы пользователя в этом запросе не передаются.
+Для сохранения совместимости при обновлении вёрстки HH.ru расширение периодически загружает статический JSON-файл `config/hh-selectors.json` из публичного репозитория `reviewer-ai-public` (только чтение). Персональные данные в этом запросе не передаются; удалённый исполняемый код не загружается.
 
 ### 5. Удаление данных и обратная связь
-Пользователь может в любой момент очистить историю, кэш резюме и API-ключи в панели настроек или удалить расширение (браузер автоматически удалит локальное хранилище).
+Пользователь может в любой момент очистить историю, кэш и ключи в панели управления либо удалить расширение (браузер автоматически удалит локальное хранилище).
 
-Вопросы и обращения по конфиденциальности принимаются через раздел [GitHub Issues](https://github.com/didjas88-bot/reviewer-ai-public/issues).
+Вопросы и обращения по конфиденциальности: https://github.com/didjas88-bot/reviewer-ai-public/issues
 
 ---
 
@@ -38,24 +38,24 @@
 **ревьювер.ai** is an independent browser assistant for job seekers on `hh.ru`, `hh.kz`, and `rabota.by`. It is not affiliated with or endorsed by HeadHunter (`hh.ru`).
 
 ### 1. Data Processed
-The extension operates locally within the user's browser and reads the following page content on HH.ru domains when used:
-- User resume details (title, skills, work experience summary);
+The extension operates locally within the user's browser and reads page content on HH.ru domains when used:
+- User resume details (title, skills, experience summary);
 - Vacancy card and description details (title, employer, snippet, required skills);
 - Application funnel statuses from the user's negotiations page;
 - User preferences, letter templates, and local activity logs.
 
 ### 2. Local Storage Only
-All preferences, resume snapshots, application history, ATS gap statistics, and user-provided API keys are stored **exclusively locally** in `chrome.storage.local`. The developer does not operate a backend server to collect, sell, or store user data or API keys.
+All preferences, resume snapshots, application history, market skill gap analytics, and user-provided API keys are stored **exclusively locally** in `chrome.storage.local`. The developer does not operate a backend server to collect, sell, or store user data or API keys in the free version.
 
-### 3. Third-Party AI Providers (BYOK)
-- The extension works offline using local templates without any third-party AI service.
-- When the user explicitly configures an external AI provider (e.g., OpenAI, DeepSeek, Google Gemini, OpenRouter, Anthropic, local Ollama, or a custom endpoint) with their own API key (Bring Your Own Key), relevant resume and vacancy text is sent **directly from the user's browser** to that chosen endpoint after the user grants host permission on demand.
-- Data handling by third-party AI providers is governed by their respective privacy policies. The developer never sees or relays user API keys.
+### 3. Optional User-Configured AI Providers
+- The extension works offline using local templates without any external AI service.
+- When the user explicitly configures an external or local AI provider with their own API key, relevant resume and vacancy text is sent **directly from the user's browser** to that chosen endpoint after the user grants host permission on demand (`optional_host_permissions`).
+- Third-party AI data handling is governed by the respective provider's privacy policy.
 
 ### 4. Read-Only Selector Configuration
-The extension periodically fetches a static JSON file (`config/hh-selectors.json`) containing CSS selector mappings for HH.ru layout compatibility. No personal data is sent in this request, and no remote executable code is fetched or run.
+The extension periodically fetches a static JSON file (`config/hh-selectors.json`) from `reviewer-ai-public` containing CSS selector mappings for HH.ru layout compatibility. No personal data is sent and no remote executable code is fetched or executed.
 
 ### 5. Data Deletion & Contact
-You can clear all stored history, cached resumes, and API keys at any time inside the extension dashboard, or uninstall the extension to remove all local storage.
+You can clear stored history, cached resumes, and API keys at any time inside the dashboard, or uninstall the extension to remove all local storage.
 
-For privacy inquiries or support, please open a ticket via [GitHub Issues](https://github.com/didjas88-bot/reviewer-ai-public/issues).
+Privacy inquiries and support: https://github.com/didjas88-bot/reviewer-ai-public/issues
