@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "serp": {
     "vacancyCard": [
       "[data-qa=\"vacancy-serp__vacancy\"]",
@@ -44,7 +44,8 @@
       "[data-qa=\"vacancy-response-popup-form\"]",
       "[data-qa=\"vacancy-response-popup\"]",
       "[data-qa=\"modal-overlay\"]",
-      ".bloko-modal"
+      ".bloko-modal",
+      "[role=\"dialog\"]"
     ],
     "letterToggle": [
       "[data-qa=\"vacancy-response-letter-toggle\"]",
@@ -120,8 +121,13 @@
   "guard": {
     "captcha": [
       "[data-qa=\"captcha\"]",
+      "[data-qa*=\"captcha\"]",
       "iframe[src*=\"captcha\"]",
-      "img[src*=\"captcha\"]"
+      "iframe[src*=\"smartcaptcha\"]",
+      "iframe[title*=\"captcha\" i]",
+      "img[src*=\"captcha\"]",
+      "input[name*=\"captcha\" i]",
+      ".smartcaptcha-container"
     ],
     "dailyLimitReached": [
       "[data-qa=\"vacancy-response-popup-limit-exceeded\"]"
