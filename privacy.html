@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Политика конфиденциальности / Privacy Policy — ревьювер.ai</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">✓</span>
+          <span>ревьювер<span class="brand-accent">.ai</span></span>
+        </a>
+        <nav class="nav" aria-label="Навигация">
+          <a href="index.html">Обзор</a>
+          <a class="active" href="privacy.html">Конфиденциальность</a>
+          <a href="terms.html">Условия</a>
+          <a href="disclaimer.html">Дисклеймер</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <article class="card doc-card">
+        <h1>Политика конфиденциальности / Privacy Policy</h1>
+        <p class="meta-note">Дата обновления / Last updated: 7 декабря 2026 г. / December 7, 2026</p>
+        <div class="lang-switch">
+          <a class="pill" href="#ru">Русская версия</a>
+          <a class="pill" href="#en">English Version</a>
+        </div>
+
+        <h2 id="ru">Русская версия</h2>
+        <p>
+          Настоящая Политика конфиденциальности описывает порядок обработки информации при
+          использовании браузерного расширения <strong>ревьювер.ai</strong> (далее — «Расширение») и
+          статического информационного сайта <code>didjas88-bot.github.io/reviewer-ai-public</code>.
+          Расширение является независимым клиентским инструментом для площадок <code>hh.ru</code>,
+          <code>hh.kz</code> и <code>rabota.by</code> и <strong>не связано с ООО «Хэдхантер»</strong>.
+        </p>
+
+        <h3>1. Принцип локальной работы и статус по 152-ФЗ</h3>
+        <ul>
+          <li>Расширение работает <strong>исключительно локально</strong> на устройстве пользователя в браузерах на движке Chromium.</li>
+          <li>Все настройки, фильтры, кэш резюме, история вакансий, очередь анкет, статистика требований и введённые API-ключи хранятся только в <code>chrome.storage.local</code> на устройстве пользователя.</li>
+          <li>Разработчик <strong>не имеет собственных серверов</strong> для сбора, хранения или передачи персональных данных пользователей и не выступает оператором персональных данных по смыслу ст. 3 Федерального закона № 152-ФЗ «О персональных данных».</li>
+          <li>Информационный сайт не содержит форм регистрации, обратной связи или оплаты и не использует cookies, пиксели отслеживания и стороннюю веб-аналитику.</li>
+        </ul>
+
+        <h3>2. Какие данные обрабатываются локально</h3>
+        <ul>
+          <li>Сведения из резюме пользователя (должность, навыки, опыт, грамматический род для согласования писем).</li>
+          <li>Сведения из карточек и описаний вакансий (название, компания, требования, навыки, наличие анкет/тестов).</li>
+          <li>Статусы откликов в разделе переговоров для локального расчёта воронки.</li>
+          <li>Пользовательские настройки фильтров, пауз, шаблоны писем и локальный журнал событий.</li>
+        </ul>
+        <p>
+          Расширение <strong>не считывает, не сохраняет и не передаёт</strong> пароли, платёжные
+          реквизиты или авторизационные cookies на сторонние серверы.
+        </p>
+
+        <h3>3. Подключение нейросети со своим ключом (BYOK) и ст. 12 152-ФЗ</h3>
+        <ul>
+          <li>По умолчанию Расширение работает автономно на локальных шаблонах без отправки данных во внешние ИИ-сервисы (также поддерживаются локальные модели Ollama на <code>127.0.0.1</code>).</li>
+          <li>При самостоятельном подключении внешнего облачного провайдера ИИ (OpenAI, Gemini, Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode или cURL) фрагменты резюме и вакансии отправляются напрямую из браузера на выбранный адрес только после явного подтверждения разрешения браузера (<code>optional_host_permissions</code>).</li>
+          <li>Разработчик не проксирует запросы, не имеет доступа к вашим API-ключам и текстам писем. Пользователь самостоятельно оценивает политику выбранного ИИ-сервиса и несёт ответственность за возможную трансграничную передачу сведений в соответствии со ст. 12 152-ФЗ.</li>
+        </ul>
+
+        <h3>4. Статическая конфигурация селекторов</h3>
+        <p>
+          Для совместимости при изменении вёрстки HH.ru Расширение периодически считывает
+          статический файл <code>config/hh-selectors.json</code> из публичного репозитория
+          <code>reviewer-ai-public</code>. Персональные данные в этом запросе не передаются;
+          удалённый исполняемый код не загружается и не выполняется.
+        </p>
+
+        <h3>5. Диагностический отчёт и соответствие Limited Use</h3>
+        <p>
+          Экспорт файла диагностики запускается только вручную пользователем и автоматически
+          очищает API-ключи, токены, email, телефоны, cookies и идентификаторы/тексты резюме.
+          Использование данных строго соответствует <strong>Chrome Web Store User Data Policy</strong>,
+          включая требования <strong>Limited Use</strong>: данные никогда не продаются и не
+          используются для рекламы, трекинга или скоринга.
+        </p>
+
+        <h3>6. Удаление данных и контакты</h3>
+        <p>
+          Вы можете в любой момент очистить историю, очередь, журнал и ключи в панели управления
+          либо удалить Расширение (браузер автоматически удалит локальное хранилище).
+          Вопросы по конфиденциальности:
+          <a href="mailto:help.reviewer.ai@yandex.com">help.reviewer.ai@yandex.com</a> ·
+          <a href="https://github.com/didjas88-bot/reviewer-ai-public/issues" target="_blank" rel="noreferrer">GitHub Issues</a>.
+        </p>
+
+        <h2 id="en">English Version</h2>
+        <p>
+          This Privacy Policy explains how information is handled when you use the
+          <strong>ревьювер.ai</strong> browser extension (the "Extension") and its static website.
+          The Extension is an independent client-side assistant for <code>hh.ru</code>,
+          <code>hh.kz</code>, and <code>rabota.by</code> and is <strong>not affiliated with HeadHunter</strong>.
+        </p>
+
+        <h3>1. Local-Only Storage &amp; No Backend</h3>
+        <ul>
+          <li>All preferences, resume snapshots, application history, queues, skill-gap statistics, and user-provided API keys are stored exclusively locally in <code>chrome.storage.local</code>.</li>
+          <li>The developer operates no backend servers to collect, store, sell, or access user data. The static website uses no cookies, analytics trackers, or data-collection forms.</li>
+        </ul>
+
+        <h3>2. Data Processed Locally</h3>
+        <p>
+          During active use on HH.ru domains, the Extension reads resume details (title, skills,
+          experience summary, grammatical gender), vacancy details, negotiation funnel statuses, and
+          local settings. Passwords, payment details, and session cookies are never collected or
+          transmitted to third-party servers.
+        </p>
+
+        <h3>3. Optional BYOK AI Providers</h3>
+        <p>
+          By default, the Extension operates offline using local templates (and supports local
+          Ollama models). If you voluntarily configure an external AI provider with your own API
+          key, relevant vacancy and resume excerpts are sent directly from your browser to that
+          endpoint only after you grant on-demand host permission (<code>optional_host_permissions</code>).
+          Third-party AI handling is governed by the respective provider's privacy policy.
+        </p>
+
+        <h3>4. Read-Only Selector Config &amp; Limited Use</h3>
+        <p>
+          The Extension periodically fetches a static JSON selector map (<code>config/hh-selectors.json</code>)
+          with no personal data sent and no remote executable code loaded. All data usage strictly
+          adheres to the <strong>Chrome Web Store User Data Policy</strong>, including the
+          <strong>Limited Use</strong> requirements. Manual diagnostic exports automatically redact
+          API keys, emails, phones, cookies, and resume hashes/text.
+        </p>
+
+        <h3>5. Deletion &amp; Contact</h3>
+        <p>
+          Clear data inside the dashboard or uninstall the Extension at any time to remove all local
+          storage. Contact:
+          <a href="mailto:help.reviewer.ai@yandex.com">help.reviewer.ai@yandex.com</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <span>© 2026 ревьювер.ai · Независимый инструмент (не связан с HeadHunter / HH.ru)</span>
+        <div class="footer-links">
+          <a href="index.html">Обзор</a>
+          <a href="terms.html">Условия использования</a>
+          <a href="disclaimer.html">Отказ от ответственности</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
