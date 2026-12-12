@@ -1,6 +1,6 @@
 # Политика конфиденциальности / Privacy Policy — ревьювер.ai
 
-**Дата обновления / Last updated:** 7 декабря 2026 г. / December 7, 2026
+**Дата обновления / Last updated:** 12 декабря 2026 г. / December 12, 2026
 
 ---
 
@@ -31,7 +31,7 @@
 ### 3. Подключение нейросети со своим ключом (BYOK) и трансграничная передача (ст. 12 152-ФЗ)
 
 - По умолчанию Расширение работает полностью автономно на локальных шаблонах без отправки данных на внешние серверы ИИ. Пользователь также может использовать локальные модели (например, Ollama на `127.0.0.1`), не передавая данные в интернет.
-- Если пользователь **по собственной инициативе** подключает внешний облачный сервис ИИ (OpenAI, Google Gemini, Anthropic Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode или пользовательский cURL-шлюз) со своим API-ключом, фрагменты описания вакансии и резюме отправляются напрямую из браузера пользователя на выбранный им адрес **только после явного предоставления разрешения браузера** (`optional_host_permissions`).
+- Если пользователь **по собственной инициативе** подключает внешний облачный сервис ИИ или шлюз (Ollama Cloud, OpenAI, Google Gemini, Anthropic Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode, Fluxion AI, AgentRouter, LiteLLM, 9Router, собственный OpenAI-совместимый API или пользовательский cURL-шлюз) со своим API-ключом, фрагменты описания вакансии и резюме отправляются напрямую из браузера пользователя на выбранный им адрес **только после явного предоставления разрешения браузера** (`optional_host_permissions`).
 - Разработчик не выступает посредником, не проксирует запросы, не видит API-ключи и тексты писем и не контролирует политику обработки данных выбранного пользователем ИИ-провайдера.
 - Пользователь самостоятельно оценивает применимость условий и политики конфиденциальности выбранного сервиса ИИ и самостоятельно несёт ответственность за возможную трансграничную передачу сведений из своего резюме в соответствии со ст. 12 152-ФЗ и применимым законодательством.
 
@@ -86,7 +86,7 @@ The Extension **never reads, stores, or transmits** user passwords, payment deta
 ### 3. Optional Bring-Your-Own-Key (BYOK) AI Providers
 
 - By default, the Extension operates offline using local templates with zero external AI traffic, and also supports local models (e.g., Ollama on `127.0.0.1`).
-- If you voluntarily configure an external AI provider (OpenAI, Google Gemini, Anthropic Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode, or a custom cURL endpoint) with your own API key, relevant vacancy and resume excerpts are sent directly from your browser to that chosen endpoint **only after you grant on-demand host permission** (`optional_host_permissions`).
+- If you voluntarily configure an external AI provider or gateway (Ollama Cloud, OpenAI, Google Gemini, Anthropic Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode, Fluxion AI, AgentRouter, LiteLLM, 9Router, custom OpenAI-compatible API, or a custom cURL endpoint) with your own API key, relevant vacancy and resume excerpts are sent directly from your browser to that chosen endpoint **only after you grant on-demand host permission** (`optional_host_permissions`).
 - The developer does not proxy these requests, cannot access your API keys or letters, and is not responsible for third-party AI providers' data practices. You are solely responsible for reviewing the chosen AI provider's privacy terms and any cross-border data transfer initiated by your configuration.
 
 ### 4. Read-Only Selector Configuration

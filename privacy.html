@@ -25,7 +25,7 @@
     <main class="wrap">
       <article class="card doc-card">
         <h1>Политика конфиденциальности / Privacy Policy</h1>
-        <p class="meta-note">Дата обновления / Last updated: 7 декабря 2026 г. / December 7, 2026</p>
+        <p class="meta-note">Дата обновления / Last updated: 12 декабря 2026 г. / December 12, 2026</p>
         <div class="lang-switch">
           <a class="pill" href="#ru">Русская версия</a>
           <a class="pill" href="#en">English Version</a>
@@ -63,7 +63,7 @@
         <h3>3. Подключение нейросети со своим ключом (BYOK) и ст. 12 152-ФЗ</h3>
         <ul>
           <li>По умолчанию Расширение работает автономно на локальных шаблонах без отправки данных во внешние ИИ-сервисы (также поддерживаются локальные модели Ollama на <code>127.0.0.1</code>).</li>
-          <li>При самостоятельном подключении внешнего облачного провайдера ИИ (OpenAI, Gemini, Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode или cURL) фрагменты резюме и вакансии отправляются напрямую из браузера на выбранный адрес только после явного подтверждения разрешения браузера (<code>optional_host_permissions</code>).</li>
+          <li>При самостоятельном подключении внешнего облачного провайдера ИИ или шлюза (Ollama Cloud, OpenAI, Google Gemini, Anthropic Claude, DeepSeek, OpenRouter, Qwen, Moonshot, Z.ai, Groq, Nvidia NIM, OpenCode, Fluxion AI, AgentRouter, LiteLLM, 9Router, собственный OpenAI-совместимый API или cURL) фрагменты резюме и вакансии отправляются напрямую из браузера на выбранный адрес только после явного подтверждения разрешения браузера (<code>optional_host_permissions</code>).</li>
           <li>Разработчик не проксирует запросы, не имеет доступа к вашим API-ключам и текстам писем. Пользователь самостоятельно оценивает политику выбранного ИИ-сервиса и несёт ответственность за возможную трансграничную передачу сведений в соответствии со ст. 12 152-ФЗ.</li>
         </ul>
 
@@ -118,10 +118,13 @@
         <h3>3. Optional BYOK AI Providers</h3>
         <p>
           By default, the Extension operates offline using local templates (and supports local
-          Ollama models). If you voluntarily configure an external AI provider with your own API
-          key, relevant vacancy and resume excerpts are sent directly from your browser to that
-          endpoint only after you grant on-demand host permission (<code>optional_host_permissions</code>).
-          Third-party AI handling is governed by the respective provider's privacy policy.
+          Ollama models). If you voluntarily configure an external AI provider or gateway (Ollama
+          Cloud, OpenAI, Google Gemini, Anthropic Claude, DeepSeek, OpenRouter, Qwen, Moonshot,
+          Z.ai, Groq, Nvidia NIM, OpenCode, Fluxion AI, AgentRouter, LiteLLM, 9Router, custom
+          OpenAI-compatible API, or cURL) with your own API key, relevant vacancy and resume
+          excerpts are sent directly from your browser to that endpoint only after you grant
+          on-demand host permission (<code>optional_host_permissions</code>). Third-party AI
+          handling is governed by the respective provider's privacy policy.
         </p>
 
         <h3>4. Read-Only Selector Config &amp; Limited Use</h3>
